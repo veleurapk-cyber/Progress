@@ -1,0 +1,16 @@
+project_id = "veleura"
+
+[functions.storefront]
+verify_jwt = false
+
+[functions.checkout]
+verify_jwt = false
+
+[functions.mailer]
+verify_jwt = false
+
+[functions.admin]
+verify_jwt = true
+
+[functions.admin-setup]
+verify_jwt = false
